@@ -1,0 +1,5 @@
+/obj
+.depend
+*.d
+.cache
+compile_commands.json
